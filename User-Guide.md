@@ -1,4 +1,5 @@
 * Download and open Netbeans
+* Import the files as a project
 * Set up your Postgres Server
 - If you have a Mac, download [Postgres the app](http://postgresapp.com)
 - Import the Postgresql library into Netbeans
