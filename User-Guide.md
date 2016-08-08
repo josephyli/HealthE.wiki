@@ -4,7 +4,9 @@
 * Import the files as a project
 * Set up your Postgres Server
 - If you have a Mac, download [Postgres the app](http://postgresapp.com)
-- Create two tables: Users and SleepTime
+- Create two tables: Users and SleepTime (we love [Postico](https://eggerapps.at/postico/)!)
+![sleeptime table structure](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/sleeptime-structure.png)
+![user table structure](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/users-structure.png)
 - Import the Postgresql library into Netbeans
 
 ![library import](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/netbeans-import.png)
