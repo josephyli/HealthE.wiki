@@ -16,6 +16,7 @@
 
 # Use
 * Register for a new account with a username and password
+![log in window](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/login.png)
 * Once logged in, enter using date picker and number of hours slept (decimals allowed)
 ![logged in](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/sleep1.png)
 * Click generate graph to update the chart
