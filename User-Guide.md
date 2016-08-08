@@ -14,4 +14,8 @@
 ![database services](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/netbeans-postgres.png)
 
 ## Use
-* You can register for a new account
+* Register for a new account with a username and password
+* Once logged in, enter using date picker and number of hours slept (decimals allowed)
+![logged in](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/sleep1.png)
+
+![sleeptime window](https://dl.dropboxusercontent.com/u/2766981/ICS%20491%20images/sleep2.png)
